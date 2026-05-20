@@ -1,0 +1,91 @@
+/* RESET & BASE */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f8fafc; color: #1e293b; }
+
+/* NAVBAR - MOBILE FIRST */
+.navbar {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ flex-wrap: wrap; /* izinkan baris baru di mobile */
+ background: #1e293b;
+ padding: 16px 24px;
+ gap: 12px;
+}
+.brand { color: #fff; font-size: 1.4rem; font-weight: bold; }
+
+/* Tombol hamburger - hanya tampil di mobile */
+.menu-btn {
+ display: block;
+ background: none; border: none;
+ color: #fff; font-size: 1.5rem; cursor: pointer;
+}
+
+/* Nav links - tersembunyi di mobile, tampil saat .open */
+.nav-links {
+ display: none;
+ width: 100%;
+ list-style: none;
+ flex-direction: column;
+ gap: 0;
+}
+.nav-links.open { display: flex; }
+.nav-links a {
+ display: block;
+ color: #94a3b8; text-decoration: none;
+ padding: 10px 0;
+ border-top: 1px solid #334155;
+}
+.nav-links a.active, .nav-links a:hover { color: #fff; }
+
+/* TABLET (640px ke atas) */
+@media (min-width: 640px) {
+ .menu-btn { display: none; } /* sembunyikan hamburger */
+ .nav-links {
+ display: flex;
+ flex-direction: row; /* link jadi horizontal */
+ width: auto;
+ gap: 24px;
+ }
+ .nav-links a { border-top: none; padding: 0; }
+}
+
+/* HERO */
+.hero {
+ text-align: center;
+ padding: 60px 24px;
+ background: linear-gradient(135deg, #1e40af, #3b82f6);
+ color: #fff;
+}
+.hero h1 { font-size: 2rem; margin-bottom: 12px; }
+.hero p { font-size: 1rem; color: #bfdbfe; }
+
+@media (min-width: 768px) {
+ .hero h1 { font-size: 2.8rem; }
+ .hero p { font-size: 1.2rem; }
+}
+
+/* CONTAINER & GRID */
+.container { max-width: 1200px; margin: 0 auto; padding: 40px 24px; }
+.container h2 { margin-bottom: 8px; }
+.container > p { color: #64748b; margin-bottom: 24px; font-size: 0.9rem; }
+
+.auto-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+ gap: 16px;
+}
+.item {
+ background: #1e40af; color: #fff;
+ border-radius: 8px;
+ padding: 32px 20px;
+ text-align: center;
+ font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+ background: #1e293b; color: #94a3b8;
+ text-align: center; padding: 20px;
+ font-size: 0.85rem;
+}

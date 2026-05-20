@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Latihan Responsive</title>
+ <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+ <nav class="navbar">
+ <span class="brand">WebKu</span>
+ <button class="menu-btn" id="menuBtn">☰</button>
+ <ul class="nav-links" id="navLinks">
+ <li><a href="index.html">Beranda</a></li>
+ <li><a href="flexbox.html">Flexbox</a></li>
+ <li><a href="grid.html">Grid</a></li>
+ <li><a href="responsive.html" class="active">Responsive</a></li>
+ </ul>
+ </nav>
+
+ <section class="hero">
+ <h1>Responsive Design</h1>
+ <p>Halaman ini tampil rapi di semua ukuran layar.</p>
+ </section>
+
+ <main class="container">
+ <h2>Grid Responsif Otomatis</h2>
+ <p>Ubah lebar browser dan lihat kolom menyesuaikan sendiri.</p>
+ <div class="auto-grid">
+ <div class="item">Item 1</div>
+ <div class="item">Item 2</div>
+ <div class="item">Item 3</div>
+ <div class="item">Item 4</div>
+ <div class="item">Item 5</div>
+ <div class="item">Item 6</div>
+ </div>
+ </main>
+
+ <footer class="footer">
+ <p>Copyright 2026 WebKu</p>
+ </footer>
+
+ <script>
+ // Hamburger menu toggle - mobile only
+ document.getElementById("menuBtn").addEventListener("click", () => {
+ document.getElementById('navLinks').classList.toggle('open');
+ });
+ </script>
+
+</body>
+</html>
